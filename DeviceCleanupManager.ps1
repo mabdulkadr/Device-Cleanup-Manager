@@ -1,4 +1,7 @@
 <#
+.TITLE
+    Device Cleanup Manager - WPF tool for Active Directory computer cleanup
+
 .SYNOPSIS
     Device Cleanup Manager (WPF) - Active Directory Computer Cleanup and Control.
 
@@ -19,19 +22,37 @@
     Requires Domain admin / delegated AD rights (recommended). A domain context is required for
     LDAP OU loading. RSAT ActiveDirectory module is required for AD actions (search/enable/disable/delete).
 
+.TAGS
+    ActiveDirectory, WPF GUI, Computer Management, Cleanup
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    Domain admin or delegated AD rights to search, enable, disable, and delete computer objects
+
+.AUTHOR
+    Mohammad Abdelkader Omar
+
+.VERSION
+    2.0
+
+.CHANGELOG
+    2.0 - Full WPF rebuild with LDAP OU loader, CSV import, and protection rules.
+    1.0 - Initial release.
+
+.LASTUPDATE
+    2026-02-25
+
 .EXAMPLE
     .\DeviceCleanupManager.ps1
 
 .NOTES
-    Author      : Mohammad Abdelkader Omar
     Website     : https://momar.tech
     LinkedIn    : https://www.linkedin.com/in/mabdulkadr/
-    Date        : 2026-02-25
-    Version     : 2.0
-    Changelog   :
-                 2.0 - Full WPF rebuild with LDAP OU loader, CSV import, and protection rules.
-                 1.0 - Initial release.
 #>
+
+#Requires -Version 5.1
 
 #region ======================== CONFIG / CONSTANTS ========================
 Set-StrictMode -Version 2.0
