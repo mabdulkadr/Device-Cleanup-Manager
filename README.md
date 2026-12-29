@@ -149,6 +149,8 @@ Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Report iss
 GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 Website: [momar.tech](https://momar.tech)
 
+Tool page: [Device Cleanup Manager on momar.tech](https://www.momar.tech/p/device-cleanup-manager-tool.html)
+
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
