@@ -4,8 +4,6 @@
 
 **WPF GUI for safe Active Directory computer cleanup**
 
-أداة WPF لتنظيف حسابات أجهزة Active Directory بأمان: تعطيل أو تفعيل أو حذف جماعي مع تأكيد وقواعد حماية للوحدات التنظيمية.
-
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge)](https://www.microsoft.com/windows)
 [![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
